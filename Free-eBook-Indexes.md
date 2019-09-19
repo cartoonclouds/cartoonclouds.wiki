@@ -8,4 +8,5 @@
 * ftp://ftp.micronet-rostov.ru/linux-support/books/
 * http://backspaces.net/temp/
 * https://nscpolteksby.ac.id/ebook/book/computer-engineering/
-* 
+* https://ikamy.ch/public/_f/IT/programmingbooks2.php
+*
