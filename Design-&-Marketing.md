@@ -28,9 +28,9 @@
 * https://uxpa.org
 * https://usabilitygeek.com/
 * https://uxplanet.org/
-* 
-* 
-* 
+* https://www.webdesignerdepot.com/
+* https://uxmag.com/
+* https://1stwebdesigner.com
 * 
 
 
@@ -38,20 +38,28 @@
 * http://styletil.es/
 * http://ui-patterns.com/
 * https://designsystemsrepo.com/tools/
+* https://material.io/resources/color/
+* 
 
 # Design Example Sites
 * https://design.google/library/material-design-awards-2018/
 * https://designsystemsrepo.com/
+* https://www.behance.net
+
 
 
 # Style Guides
 * https://design.google/library/io-2019-our-definitive-guide-design/
 * https://alistapart.com/article/creating-style-guides/
 * http://styleguides.io/tools.html
+* https://webstyleguide.com/
 
 # Assets
 * https://design.google/resources/
 * https://freebiesbug.com/
+
+## Fonts
+* https://fonts.google.com/
 
 ## Icons
 * https://downloadfreesvgicons.com/
