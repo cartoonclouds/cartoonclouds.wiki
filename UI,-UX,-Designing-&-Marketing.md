@@ -1,5 +1,3 @@
-// design & marketing resources
-
 
 # Guides, Tutorials, Blogs
 * https://design.google/
