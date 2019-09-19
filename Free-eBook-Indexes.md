@@ -10,7 +10,10 @@
 * https://nscpolteksby.ac.id/ebook/book/computer-engineering/
 * https://ikamy.ch/public/_f/IT/programmingbooks2.php
 * https://edgeconsult.me/lib/
-* 
+* http://index-of.es/Varios-2/
+* http://www.softouch.on.ca/kb/data/
+* http://213.55.83.214:8181/
+* https://www.free-ebooks.net/
 * 
 * 
 * 
