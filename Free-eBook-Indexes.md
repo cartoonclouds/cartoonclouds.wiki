@@ -9,4 +9,13 @@
 * http://backspaces.net/temp/
 * https://nscpolteksby.ac.id/ebook/book/computer-engineering/
 * https://ikamy.ch/public/_f/IT/programmingbooks2.php
-*
+* https://edgeconsult.me/lib/
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
