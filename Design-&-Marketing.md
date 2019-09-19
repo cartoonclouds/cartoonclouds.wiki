@@ -11,6 +11,20 @@
 * http://www.webology.org/
 * https://www.webdesignerdepot.com
 * https://alistapart.com
+* https://www.interaction-design.org
+* https://thenextweb.com
+* http://styleguides.io/
+* https://24ways.org
+* https://material.io
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 
 # Online Design Tools
