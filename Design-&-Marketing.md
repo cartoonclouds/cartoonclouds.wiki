@@ -20,7 +20,14 @@
 * https://ux.walkme.com
 * https://futuredev.info/
 * https://www.uxpin.com/
-* 
+* https://material.io/
+* https://designmodo.com/
+* https://www.interaction-design.org/
+* https://www.usability.gov/
+* https://principles.design/
+* https://uxpa.org
+* https://usabilitygeek.com/
+* https://uxplanet.org/
 * 
 * 
 * 
@@ -32,7 +39,7 @@
 * http://ui-patterns.com/
 * https://designsystemsrepo.com/tools/
 
-# Design Examples
+# Design Example Sites
 * https://design.google/library/material-design-awards-2018/
 * https://designsystemsrepo.com/
 
@@ -40,5 +47,23 @@
 # Style Guides
 * https://design.google/library/io-2019-our-definitive-guide-design/
 * https://alistapart.com/article/creating-style-guides/
+* http://styleguides.io/tools.html
 
-# Stock Art
+# Assets
+* https://design.google/resources/
+* https://freebiesbug.com/
+
+## Icons
+* https://downloadfreesvgicons.com/
+* https://roundicons.com/
+* https://thesquid.ink/flat-icons/
+* https://iconpharm.com/
+* https://www.iconfinder.com/
+* https://iconify.design/
+* http://svgicons.sparkk.fr/
+* https://icomoon.io/
+* https://icons8.com/
+* https://www.flaticon.com/
+* https://thenounproject.com/
+* https://smashicons.com/
+* https://iconmonstr.com/
