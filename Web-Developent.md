@@ -5,6 +5,9 @@
 * https://www.smashingmagazine.com/
 * https://www.html5rocks.com
 * https://developers.google.com/
+* https://stackoverflow.com/
+* https://caniuse.com/
 
 # Others
 * https://itnext.io/
+* https://devhints.io/
