@@ -16,10 +16,10 @@
 * http://styleguides.io/
 * https://24ways.org
 * https://material.io
-* 
-* 
-* 
-* 
+* https://designsystemsrepo.com/articles/
+* https://ux.walkme.com
+* https://futuredev.info/
+* https://www.uxpin.com/
 * 
 * 
 * 
@@ -30,10 +30,11 @@
 # Online Design Tools
 * http://styletil.es/
 * http://ui-patterns.com/
+* https://designsystemsrepo.com/tools/
 
 # Design Examples
 * https://design.google/library/material-design-awards-2018/
-
+* https://designsystemsrepo.com/
 
 
 # Style Guides
